@@ -1,0 +1,33 @@
+# Product Requirement Document (PRD) - Zefikaluxe.id
+
+## Brand Overview
+- **Brand:** Zefikaluxe.id
+- **Tagline:** Comfort & Elegance
+- **Industry:** Fashion Muslim / Modest Wear (Premium Hijab)
+- **Positioning:** Soft Luxury, Feminine, Premium, Elegant.
+
+## Sitemap
+1. **Beranda (Home)**: Hero banner (lavender/ivory), Why Choose Zefika, Featured Collection, Testimonials.
+2. **Tentang Kami (About Us)**: Brand story, philosophy, mission.
+3. **Produk (Product Listing)**: Grid with categories (Paris, Voal, Pashmina, etc.).
+4. **Detail Produk (Product Detail)**: Gallery, specs, CTA (WhatsApp).
+5. **Keranjang (Cart)**: Order list, checkout to WhatsApp.
+6. **FAQ**: Accordion-style questions.
+7. **Kontak (Contact)**: WhatsApp, Instagram, Email, Contact Form.
+
+## Design System
+- **Colors:**
+  - Primary: Deep Plum (#6F2D5B)
+  - Secondary: Dusty Lavender (#B88AAF)
+  - Accent: Soft Mauve (#D7B5CF)
+  - Highlight: Champagne Gold (#C8A26A)
+  - Background: Warm Ivory (#FAF7F5)
+- **Typography:**
+  - Headings: Cormorant Garamond (Elegant Serif)
+  - Body: Poppins (Clean Sans-serif)
+- **UI Elements:** 16px border radius, soft shadows, whitespace-heavy.
+- **Animations:** Fade-in, hover lift, smooth transitions.
+
+## User Flow
+- **Direct Buy:** Home -> Product -> Detail -> Buy Now (WhatsApp).
+- **Cart Buy:** Home -> Product -> Add to Cart -> Cart -> Checkout (WhatsApp).

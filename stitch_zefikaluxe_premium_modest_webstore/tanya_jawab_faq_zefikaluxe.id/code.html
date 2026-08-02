@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FAQ | Zefikaluxe.id - Exclusive Modest Luxury</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=EB+Garamond:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#541643",
+                    "inverse-primary": "#ffade0",
+                    "surface-container": "#f8ebef",
+                    "tertiary": "#3f273c",
+                    "inverse-on-surface": "#fbedf2",
+                    "surface-container-high": "#f2e5e9",
+                    "background": "#fff8f9",
+                    "on-background": "#201a1d",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#7a5274",
+                    "secondary-container": "#fecbf3",
+                    "surface-container-low": "#fef0f5",
+                    "primary-fixed": "#ffd8ed",
+                    "primary-container": "#6f2d5b",
+                    "on-tertiary-fixed-variant": "#583f54",
+                    "on-primary-container": "#ed99cd",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#2f0f2d",
+                    "secondary-fixed-dim": "#e9b7df",
+                    "surface-dim": "#e3d7db",
+                    "on-tertiary-fixed": "#291427",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#d5c1ca",
+                    "on-primary-fixed-variant": "#712e5c",
+                    "tertiary-container": "#573d53",
+                    "on-secondary-fixed-variant": "#603a5a",
+                    "error-container": "#ffdad6",
+                    "outline": "#83737b",
+                    "on-primary-fixed": "#3b002e",
+                    "secondary": "#7a5173",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#8c4675",
+                    "tertiary-fixed-dim": "#dfbcd7",
+                    "primary-fixed-dim": "#ffade0",
+                    "on-surface": "#201a1d",
+                    "inverse-surface": "#362e32",
+                    "surface-bright": "#fff8f9",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#fcd8f3",
+                    "surface": "#fff8f9",
+                    "secondary-fixed": "#ffd7f5",
+                    "surface-variant": "#ecdfe4",
+                    "on-surface-variant": "#51434a",
+                    "on-tertiary-container": "#cba9c3",
+                    "surface-container-highest": "#ecdfe4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "section-gap": "80px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "stack-md": "16px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "body-md": ["Be Vietnam Pro"],
+                    "display-lg": ["EB Garamond"],
+                    "body-sm": ["Be Vietnam Pro"],
+                    "headline-sm": ["EB Garamond"],
+                    "label-caps": ["Be Vietnam Pro"],
+                    "headline-md": ["EB Garamond"],
+                    "body-lg": ["Be Vietnam Pro"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .accordion-item.active .accordion-content {
+            max-height: 500px;
+        }
+        .accordion-item.active .icon-rotate {
+            transform: rotate(180deg);
+        }
+        .glass-card {
+            background: rgba(255, 248, 249, 0.6);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(215, 181, 207, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md dark:bg-surface-container-lowest/80 border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center px-margin-desktop py-4 w-full max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md tracking-widest text-primary dark:text-inverse-primary">Zefikaluxe.id</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Paris</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Voal</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Pashmina</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Silk</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Accessories</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Collections</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-primary hover:opacity-70 transition-opacity" data-icon="shopping_bag">shopping_bag</button>
+<button class="material-symbols-outlined text-primary hover:opacity-70 transition-opacity" data-icon="favorite">favorite</button>
+<button class="material-symbols-outlined text-primary hover:opacity-70 transition-opacity" data-icon="person">person</button>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-section-gap">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-desktop mb-16 text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Graceful Guidance</h1>
+<p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto italic">Explore our most frequently asked questions to ensure your Zefikaluxe experience is as seamless as the silk we weave.</p>
+</section>
+<!-- FAQ Layout: Bento Style Info + Accordion -->
+<section class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left: Quick Info Cards -->
+<div class="lg:col-span-4 space-y-gutter">
+<div class="glass-card p-stack-lg rounded-xl shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-7xl" data-icon="support_agent">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Concierge Support</h3>
+<p class="text-body-sm text-on-surface-variant mb-6">Need personalized styling advice or order help? Our team is here for you.</p>
+<button class="w-full py-3 bg-primary text-on-primary rounded-lg text-label-caps font-label-caps tracking-widest hover:shadow-lg transition-all active:scale-95">Contact Us</button>
+</div>
+<div class="bg-surface-container-low p-stack-lg rounded-xl border border-outline-variant/20">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="local_shipping">local_shipping</span>
+<h4 class="font-label-caps text-label-caps text-primary">Shipping Status</h4>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-4">Real-time tracking for your delicate packages.</p>
+<div class="flex border-b border-outline text-body-sm pb-1">
+<input class="bg-transparent border-none focus:ring-0 w-full placeholder:text-outline-variant italic" placeholder="Enter Order ID" type="text"/>
+<button class="material-symbols-outlined text-primary" data-icon="arrow_forward">arrow_forward</button>
+</div>
+</div>
+<div class="h-64 rounded-xl overflow-hidden relative shadow-sm" data-alt="A macro close-up shot of high-quality voile fabric in a soft mauve color, showing the intricate and delicate weave texture. The lighting is soft and airy, highlighting the premium craftsmanship and tactile luxury of the material. The background is softly blurred to emphasize the fabric's grace and spiritual poise." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXYWO8SQnLuO5RuF_R4vnocOdl8x8YLRZMt8vA-qo-F3h7KJEAQedUJ-LXUbadp1LTU_HnWmYZggT2KBAohBbdnlnf0H9Cy8-LMnU1QNGPveiChvTAbii4errYceuoWKEGTIj9TQb6PFhLWS0PH76Ulr3HQbGAqbP36re95j05AWQr4ZK0bdQjrmspmw4gBkCvwuvKEEexN9-YUTziLlVqROYLuda1LKnBvxJ-ylNd-ucPhgmxsy0-ab8RMx3WlTnH02xKNlWQhs0')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex flex-col justify-end p-6">
+<span class="text-on-primary text-label-caps font-label-caps mb-1">Our Craft</span>
+<h4 class="text-on-primary font-headline-sm">Pure Voal Excellence</h4>
+</div>
+</div>
+</div>
+<!-- Right: Accordion List -->
+<div class="lg:col-span-8 space-y-4">
+<!-- Category Label -->
+<h2 class="font-label-caps text-label-caps text-outline tracking-[0.2em] mb-6 block">COMMONLY ASKED</h2>
+<!-- Accordion Items -->
+<div class="space-y-3">
+<!-- Item 1: Comfort -->
+<div class="accordion-item bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:border-primary/30 transition-colors">
+<button class="w-full flex justify-between items-center px-stack-lg py-6 text-left group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">How breathable are the luxury voal fabrics?</span>
+<span class="material-symbols-outlined icon-rotate transition-transform text-outline group-hover:text-primary" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-stack-lg pb-6 text-body-md text-on-surface-variant leading-relaxed">
+                                Our signature voal is engineered for maximum breathability and all-day comfort. Using ultra-fine fibers and a specialized airy weave, Zefikaluxe ensures that even our most opaque pashminas remain light and cool, making them perfect for any climate or occasion.
+                            </div>
+</div>
+</div>
+<!-- Item 2: Color Accuracy -->
+<div class="accordion-item bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:border-primary/30 transition-colors">
+<button class="w-full flex justify-between items-center px-stack-lg py-6 text-left group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Will the colors look the same in person?</span>
+<span class="material-symbols-outlined icon-rotate transition-transform text-outline group-hover:text-primary" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-stack-lg pb-6 text-body-md text-on-surface-variant leading-relaxed">
+                                We pride ourselves on editorial-grade photography that captures the true essence of our palette. However, please note that slight variations may occur due to individual screen calibrations and natural lighting environments. Our Champagne Gold and Dusty Lavender shades are curated to maintain their richness across all lighting conditions.
+                            </div>
+</div>
+</div>
+<!-- Item 3: Shipping -->
+<div class="accordion-item bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:border-primary/30 transition-colors">
+<button class="w-full flex justify-between items-center px-stack-lg py-6 text-left group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">What are your international shipping timelines?</span>
+<span class="material-symbols-outlined icon-rotate transition-transform text-outline group-hover:text-primary" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-stack-lg pb-6 text-body-md text-on-surface-variant leading-relaxed">
+                                Domestic shipping typically arrives within 2-4 business days. For our international community, delivery usually takes 7-14 business days. All orders are packed in our signature Soft Blush protective boxing to ensure they arrive in pristine condition.
+                            </div>
+</div>
+</div>
+<!-- Item 4: Returns -->
+<div class="accordion-item bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:border-primary/30 transition-colors">
+<button class="w-full flex justify-between items-center px-stack-lg py-6 text-left group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Can I return a collection if it doesn't suit me?</span>
+<span class="material-symbols-outlined icon-rotate transition-transform text-outline group-hover:text-primary" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-stack-lg pb-6 text-body-md text-on-surface-variant leading-relaxed">
+                                We offer a 7-day return policy for items in their original, unworn condition with all tags and the Zefikaluxe seal intact. Due to the delicate nature of silk and pashmina, we perform a quality inspection on all returns to maintain our standard of luxury for every customer.
+                            </div>
+</div>
+</div>
+<!-- Item 5: How to Order -->
+<div class="accordion-item bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:border-primary/30 transition-colors">
+<button class="w-full flex justify-between items-center px-stack-lg py-6 text-left group" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">How do I place an order for limited collections?</span>
+<span class="material-symbols-outlined icon-rotate transition-transform text-outline group-hover:text-primary" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content">
+<div class="px-stack-lg pb-6 text-body-md text-on-surface-variant leading-relaxed">
+                                Simply select your desired piece, add it to your bag, and proceed to our secure checkout. For limited edition releases, we recommend signing up for our Newsletter to receive early access codes, as these exclusive designs often sell out within hours.
+                            </div>
+</div>
+</div>
+</div>
+<!-- Secondary Info -->
+<div class="mt-stack-lg p-stack-md flex items-start gap-4 bg-surface-container rounded-lg">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="info">info</span>
+<div>
+<h5 class="text-label-caps font-label-caps text-primary mb-1">Gifting Service</h5>
+<p class="text-body-sm text-on-surface-variant">Each order includes our premium packaging. For a more personalized touch, select 'Add Gift Note' at checkout to include a handwritten message on Champagne Gold stationary.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Decorative Floral Section -->
+<section class="mt-section-gap opacity-30 select-none pointer-events-none text-center">
+<div class="inline-block w-32 h-[1px] bg-outline-variant align-middle"></div>
+<span class="material-symbols-outlined text-primary mx-4 align-middle" data-icon="spa">spa</span>
+<div class="inline-block w-32 h-[1px] bg-outline-variant align-middle"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-outline-variant/20 bg-surface-container-lowest dark:bg-on-background">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="flex flex-col gap-4">
+<div class="font-headline-md text-headline-md text-primary">Zefikaluxe.id</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Providing grace through high-end modest fashion since 2024. Every piece is a testament to spiritual poise and tactile luxury.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-caps font-label-caps text-primary">Company</h4>
+<div class="flex flex-col gap-2">
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-all duration-200" href="#">Our Story</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-all duration-200" href="#">Contact Us</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-caps font-label-caps text-primary">Support</h4>
+<div class="flex flex-col gap-2">
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-all duration-200" href="#">Shipping Policy</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-all duration-200" href="#">Returns</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-all duration-200" href="#">Terms of Service</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-label-caps font-label-caps text-primary">Follow Us</h4>
+<div class="flex gap-4">
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="language" href="#">language</a>
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="share" href="#">share</a>
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="photo_camera" href="#">photo_camera</a>
+</div>
+</div>
+</div>
+<div class="text-center py-8 border-t border-outline-variant/10">
+<p class="text-body-sm font-body-sm text-on-surface-variant">© 2024 Zefikaluxe.id. Crafted for Grace.</p>
+</div>
+</footer>
+<script>
+        function toggleAccordion(btn) {
+            const item = btn.parentElement;
+            const isActive = item.classList.contains('active');
+            
+            // Close all items
+            document.querySelectorAll('.accordion-item').forEach(el => {
+                el.classList.remove('active');
+            });
+
+            // Open clicked if it wasn't active
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        }
+
+        // Search bar interaction simulator
+        document.querySelector('input[type="text"]').addEventListener('focus', function() {
+            this.parentElement.classList.add('border-primary');
+        });
+        document.querySelector('input[type="text"]').addEventListener('blur', function() {
+            this.parentElement.classList.remove('border-primary');
+        });
+    </script>
+</body></html>

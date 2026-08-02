@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Zefikaluxe.id | Exclusive Modest Luxury</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&amp;family=Be+Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "secondary-fixed-dim": "#e9b7df",
+                "tertiary-container": "#573d53",
+                "on-secondary": "#ffffff",
+                "on-primary-fixed-variant": "#712e5c",
+                "on-surface": "#201a1d",
+                "tertiary-fixed": "#fcd8f3",
+                "primary-container": "#6f2d5b",
+                "error-container": "#ffdad6",
+                "background": "#fff8f9",
+                "outline-variant": "#d5c1ca",
+                "tertiary": "#3f273c",
+                "surface-bright": "#fff8f9",
+                "surface-container-high": "#f2e5e9",
+                "outline": "#83737b",
+                "secondary": "#7a5173",
+                "surface-container-lowest": "#ffffff",
+                "on-error": "#ffffff",
+                "surface-tint": "#8c4675",
+                "primary-fixed": "#ffd8ed",
+                "on-tertiary": "#ffffff",
+                "surface-container-highest": "#ecdfe4",
+                "secondary-container": "#fecbf3",
+                "surface-container-low": "#fef0f5",
+                "surface": "#fff8f9",
+                "on-secondary-fixed-variant": "#603a5a",
+                "on-error-container": "#93000a",
+                "tertiary-fixed-dim": "#dfbcd7",
+                "surface-container": "#f8ebef",
+                "primary-fixed-dim": "#ffade0",
+                "on-tertiary-container": "#cba9c3",
+                "on-primary-fixed": "#3b002e",
+                "on-background": "#201a1d",
+                "surface-variant": "#ecdfe4",
+                "on-primary-container": "#ed99cd",
+                "inverse-primary": "#ffade0",
+                "on-secondary-container": "#7a5274",
+                "on-primary": "#ffffff",
+                "on-surface-variant": "#51434a",
+                "on-tertiary-fixed": "#291427",
+                "inverse-surface": "#362e32",
+                "primary": "#541643",
+                "secondary-fixed": "#ffd7f5",
+                "surface-dim": "#e3d7db",
+                "inverse-on-surface": "#fbedf2",
+                "error": "#ba1a1a",
+                "on-tertiary-fixed-variant": "#583f54",
+                "on-secondary-fixed": "#2f0f2d"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "stack-sm": "8px",
+                "section-gap": "80px",
+                "gutter": "24px",
+                "margin-mobile": "20px",
+                "stack-md": "16px",
+                "container-max": "1280px",
+                "stack-lg": "32px",
+                "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                "body-md": ["Be Vietnam Pro"],
+                "display-lg": ["EB Garamond"],
+                "display-lg-mobile": ["EB Garamond"],
+                "body-sm": ["Be Vietnam Pro"],
+                "headline-sm": ["EB Garamond"],
+                "label-caps": ["Be Vietnam Pro"],
+                "headline-md": ["EB Garamond"],
+                "body-lg": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .luxury-gradient {
+            background: linear-gradient(135deg, #fff8f9 0%, #fef0f5 100%);
+        }
+        .product-card-reveal .hover-actions {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .product-card-reveal:hover .hover-actions {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .gold-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #C8A26A, transparent);
+            opacity: 0.4;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md dark:bg-surface-container-lowest/80 border-b border-outline-variant/30 shadow-sm">
+<nav class="flex justify-between items-center px-margin-desktop py-4 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-lg">
+<span class="font-headline-md text-headline-md tracking-widest text-primary">Zefikaluxe.id</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-label-caps font-label-caps text-primary border-b-2 border-primary pb-1" href="#">All Collections</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Bergo</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Pashmina</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Segi Empat</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Ciput</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-low/50 transition-all duration-300 rounded-full">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-low/50 transition-all duration-300 rounded-full relative" onclick="toggleSideNav()">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-low/50 transition-all duration-300 rounded-full">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</nav>
+</header>
+<!-- SideNavBar (Cart Drawer) -->
+<aside class="fixed right-0 h-full w-96 z-[60] bg-surface-container-lowest border-l border-outline-variant shadow-2xl translate-x-full transition-transform duration-500 flex flex-col p-stack-lg" id="sideNav">
+<div class="flex justify-between items-center mb-stack-lg">
+<div>
+<h2 class="text-headline-sm font-headline-sm text-primary">Your Selection</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Exclusive Modest Luxury</p>
+</div>
+<button class="p-2 hover:bg-surface-container-high rounded-full" onclick="toggleSideNav()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex-grow overflow-y-auto space-y-stack-md">
+<!-- Empty state mockup -->
+<div class="flex flex-col items-center justify-center h-full text-center text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined text-4xl mb-stack-sm">shopping_cart</span>
+<p class="text-body-md font-body-md">Your cart is currently empty</p>
+</div>
+</div>
+<div class="pt-stack-lg border-t border-outline-variant/30 mt-auto">
+<button class="w-full bg-primary text-on-primary py-4 px-stack-lg rounded-lg font-label-caps tracking-widest hover:bg-primary-container hover:text-on-primary-container transition-all">
+                Checkout Now
+            </button>
+</div>
+</aside>
+<main class="pt-24 pb-section-gap">
+<!-- Hero Section -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-16">
+<div class="relative rounded-xl overflow-hidden h-[400px] flex items-center">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAmpvywQXC562PcFMI0R_Pv6tLaxk7K5fkswQst3k1vH6_clwvFrxSsh3y7HKkO77TwmbjAMUoJ7HY4bUEHpqH9wAaCeOdMMeYVgMlBNFgTjz-4gHyPrOInM69yQ9P5XLXvG44yLikwYb49q0ZnaK2qsuDZ_uW4kcjjsNdrZdASHFpT_NiQle9O_bspfqMEvYDGEnGsb8lrqqzBuE2mIvkyyutEr3rhwee0EvLJ3U5-x00QnHqperlCZ-vm5_yk2eyosAqiKZ5Njf4')"></div>
+</div>
+<div class="relative z-10 px-stack-lg max-w-xl">
+<h1 class="text-display-lg font-display-lg text-primary mb-stack-sm">Timeless Elegance</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-stack-lg">Curated hijab collections designed with spiritual grace and contemporary sophistication.</p>
+<div class="gold-divider mb-stack-lg"></div>
+</div>
+</div>
+</section>
+<div class="px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<!-- Filter Sidebar -->
+<aside class="space-y-stack-lg sticky top-32 h-fit">
+<div>
+<h3 class="text-label-caps font-label-caps text-primary mb-stack-md flex items-center">
+<span class="material-symbols-outlined text-sm mr-2">filter_list</span> Categories
+                    </h3>
+<ul class="space-y-3">
+<li><button class="text-body-md font-body-md text-primary font-bold transition-all flex justify-between w-full"><span>Bergo Collection</span></button></li>
+<li><button class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-all flex justify-between w-full"><span>Pashmina Series</span></button></li>
+<li><button class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-all flex justify-between w-full"><span>Segi Empat</span></button></li>
+<li><button class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-all flex justify-between w-full"><span>Inner &amp; Ciput</span></button></li>
+</ul>
+</div>
+<div>
+<h3 class="text-label-caps font-label-caps text-primary mb-stack-md">Filter by Color</h3>
+<div class="flex flex-wrap gap-3">
+<button class="w-6 h-6 rounded-full border border-outline-variant bg-[#F5F5DC] ring-offset-2 hover:ring-2 ring-primary transition-all"></button>
+<button class="w-6 h-6 rounded-full border border-outline-variant bg-[#FAF0E6] ring-offset-2 hover:ring-2 ring-primary transition-all"></button>
+<button class="w-6 h-6 rounded-full border border-outline-variant bg-[#3B2434] ring-offset-2 hover:ring-2 ring-primary transition-all"></button>
+<button class="w-6 h-6 rounded-full border border-outline-variant bg-[#C8A26A] ring-offset-2 hover:ring-2 ring-primary transition-all"></button>
+</div>
+</div>
+<div class="p-stack-md bg-surface-container-low rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-2">support_agent</span>
+<h4 class="text-body-md font-bold text-primary">Need styling advice?</h4>
+<p class="text-body-sm text-on-surface-variant mb-4">Our personal shoppers are ready to help via WhatsApp.</p>
+<a class="text-label-caps text-primary border-b border-primary pb-0.5 hover:opacity-70 transition-opacity" href="#">Consult Now</a>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="md:col-span-3">
+<div class="flex justify-between items-baseline mb-stack-lg">
+<h2 class="text-headline-md font-headline-md text-primary">New Arrivals</h2>
+<span class="text-body-sm text-on-surface-variant opacity-70">Showing 10 items</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Product 1: Bergo Size M -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDVObWndpJ_dzT7kO9gRogZp9ji97xCoUog_phEdTL8QgQ4owV_ykKIpuVkxSKTRpWuXfBraGrNifUy7n0tpr7L-kj7Ndxvy3Y9f6EMWsNnPUujvkDGtY8zlCZsHk4f1EAcaPavmpfP43UtgIkOAkejqlJDlJQxIloVGR9mb2hiq3K5y9D0zndCU-SSlavsV8HC5g5UwYzdLfRy6g2c5aJcd3tzUYAeCmY7lmeS32x9dBIOPuK4ZXE3Edqrd5wFUfusWRhYO5L090E')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Bergo Size M</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 28.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+<!-- Product 2: Bergo Size L Oval -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAN7q4cLwGvaj2UEiQr7Wyrvp4zSHf9QfC7h1DHf2hyycUQOe8wskWZq_ot6H7hfQ04Ar9Qd7w2wVUrihJ600m1noW_LcXmKMAMgrXYSoWJuwaDyZgyqNh9ZO4XSYlVi_Br1x08Etrt4M9Gp4mJPpGcn7c7HE_35Skf_fEhxDQjTCjvNHdoQTQ4PS28jSVCUhvw-6BBbTcQ1oGGFTZ5Z204pfvPt749WwUvgJX1W88qCiTOf6Casd5dY0Cm9ZXKtxeRE-qi-Zj4qDU')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Bergo Size L Oval</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 33.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+<!-- Product 3: Bergo Size L Duyung -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCja3qcKXlWwC7lmMCk36MPiNfJyrQc2DQC4DospnURh2g8dZKK_7a1duvPXXV_numXFZbZuq7rgfrt0ojGvjcABWrVw177IKKBH86yEWrtQcRmXKQa9Eh2Hj_MCy692GfSYcnotwIpssO4Cg6hv2mBpcwTY9mxEFZkxSWdUugX-c6y9dJhPyDc9AfFL8T5RZHykA8MQB6vf18_jZIM0b0S2soeDT5PrI_CUl3w-9pyDcFcP0jZl-iKI9sBirJwpB5YK_h-z4x9pSw')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Bergo Size L Duyung</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 35.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+<!-- Product 4: Bergo Size XL -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAL66IrWsU9so4jaoCkUaSRtz_MX2ds7F31jPRigqNvlfj042aTpqqCtoZBbn7WlCd4lE9cRthlf4f0eBfde3-FPDmSTnD4MBfxhSg3zcaSuDkmQPIT34ERUHkPs1KTeb78JFP1EAHGng5sa3CkV99B_ofIx0BKOIVYywkQphtwABD-Run3_ZjiOEJhvEwM9A8RLO8uEdzJhgnKXSLIWo4nuw5hjy8jSbiOcO4byxKE9AF6bHoguBeCLKjKTAscEVwNBSNMLDKEDgU')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Bergo Size XL</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 40.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+<!-- Product 5: Pashmina Ceruty -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCEDQ2PIl2VeL_q1zKfL0kkyl_oRBKMaG1-JBHs3QDC2Ntp_HjAMYiG2vyYYXRc0_2PKID4Ie_1dKS0SSs8KJV5Q4ohv3WVE0suq5XrPCvQfsAsDwuu3K9Wsn1GrPu6VdARqdtI0C8IdUr71UG-z-ajqpFn5N_XKmLnusB4frTEXc-aCOHgNrk2GOMDS-IX2Cq3WKd8msw_Stb-9uPBZMbQOEy4bqWjwSTvA9_Dgd4sk_gnxscZSvWu6cs7mGk6ATWb9bSQNEW0cWI')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Pashmina Ceruty</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 25.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+<!-- Product 6: Viscose Bamboo -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDDaUqLjVX70cBC2P7S-vbUW_5KveTySHcwYKa_QQrsc8_8VkAQJPBBQyj51hfO2ZNoFhSs5AlxFb2VhD4pTR4yRBJfSOdDg9dhRArXI5NBZ0a7779HhsaBsl3P_RC9yUYFSroK19qIa9Lwg4JY8RtpgFd7-4Tv-Xc08A4QqdMCtqPHEPau-xQGWdt3uXQyPeQXYNT8xL8lz1jTD0APss-DaMIzOQgKiXKt9xsK6CNrygAM-KIwkzAbbjEv0AmR2Pvp7bEOCIjupgg')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Viscose Bamboo</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 45.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+<!-- Product 7: Ciput Ninja -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBUkvrvfAw5iwzAu3TV4XNy1WnVdzVQyPvq1pKvz10VFyj_w-LglWPWax6Ud60hQWrNLWUgIDPutReZ3yNqw72keg97MNg4ziVimSA3ldcaWH1bb69DYhWuorZZxGbE1VNxJ-DVZqpsRLX2ur7Irnx76uSvoOhZnL_owPNbAq1XccctKvNGAhzjL6B9iEt64GmY2Hd2_oTu_9kzX0JBMfCKhUM9TMjagZTIvVmXEDvILx1EjTsEtQf-SgeUQeQ83_eC9R8xiqLUyEk')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Ciput Ninja</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 12.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+<!-- Product 8: Ciput Kepala -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA1SdPYNJcbB8FxqDEK-L2vr0uYkpxJb21C5r5uoe2kpL0GwHCheNuDchqAebUTJnf5Mvs4f7tLVDdLXd14ctY4zABizMQgrYepVzih_aaCDo79A652TuhoLHl8maMn5h1Q5I-h1vyurLwziUZgW2_m6NLdj9lCa3UufwuedvDzsA3nljY1miHQ-CzuIHQTKBXdtaknoOAq6n30GM4_qQFiCI-Oh5sksQ6_-YjR_YA1gp4W8RiKodEDmiJumx2K0KEIj3AWJszF3gE')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Ciput Kepala</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 7.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+<!-- Product 9: Segi Empat Paris -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCpuG98ADD1eZx_atNmZLnbxw4VDFPLovz43LgzXUrmQib5bkoYuDvC1xV-cscv4R8tVoNriB70Cei0mKRgNM3GdaoPP_DhXTN7fC6g4flPL6wcjJLpFGGNaSEjEdfRHnXiPeeFWI0w_ue079QpI9uGYajVvK59guGVwMCX0HZbV7sopbS41yf8q9V62IvAiv1YI1r1clmwL-AcUTALcy5qJimHUtYIFDsAQyqCAo4fqQhamdNbFgnw2O7e11MKGN-Cayohl4_nv68')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Segi Empat Paris</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 19.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+<!-- Product 10: Viscose Arabian -->
+<article class="product-card-reveal group relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-stack-sm relative">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD8q3yE-fQaE5jNNdCkWyeb0Ovas2XrpMxkjLmGgpHkjuxg1Ky6Kq8ZGKCdO-oPsIO9rmFJRDQLNmdbCdVUr5NBErzd2ysSA2D8a65BM3vxI0ZcvZEWvxPjx9B-vLizkDrPsuxeZfe84BeqFRAduKEBmkqioFh_h4Iirt6jhpLn6s6X_mcqzKGbe-ElI1anVqh0DGB2cNKI4CxcyoxXszJ26UZ1mHCFmixLVjhIUh2ay12-cyXbZH630W8qepDAN0SbXNOA8iQ0TXc')"></div>
+<div class="hover-actions absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/40 to-transparent flex flex-col gap-2">
+<button class="w-full bg-surface-container-lowest text-primary py-2 rounded font-label-caps text-[11px] hover:bg-primary hover:text-on-primary transition-colors">Detail</button>
+<button class="w-full bg-primary text-on-primary py-2 rounded font-label-caps text-[11px] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_bag</span> Add to Cart
+                                </button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-body-md font-body-md text-on-surface font-medium group-hover:text-primary transition-colors">Viscose Arabian</h3>
+<button class="text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<p class="text-primary font-bold text-body-md">Rp 35.000</p>
+<a class="mt-4 flex items-center justify-center gap-2 border border-outline-variant py-2.5 rounded-lg text-label-caps text-on-surface-variant hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">chat</span> Buy Now (WA)
+                            </a>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-16 flex justify-center items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full text-on-surface-variant hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-primary text-on-primary font-label-caps">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container text-on-surface-variant font-label-caps">2</button>
+</div>
+<button class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full text-on-surface-variant hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2">
+<span class="font-headline-md text-headline-md text-primary block mb-stack-md">Zefikaluxe.id</span>
+<p class="text-body-sm text-on-surface-variant max-w-sm mb-stack-lg">Elevating modest fashion through curated luxury textiles and timeless silhouettes. Crafted for grace, worn with dignity.</p>
+<div class="flex gap-stack-md">
+<a class="w-10 h-10 flex items-center justify-center rounded-full border border-outline-variant/30 text-on-surface-variant hover:text-primary transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12.315 2c2.43 0 2.784.012 3.855.06 1.028.046 1.581.219 1.955.365a3.99 3.99 0 0 1 1.485.967 3.99 3.99 0 0 1 .967 1.485c.145.373.32.927.365 1.955.047 1.071.059 1.425.059 3.855s-.012 2.784-.06 3.855c-.046 1.028-.219 1.581-.365 1.955a4.04 4.04 0 0 1-.967 1.485 3.99 3.99 0 0 1-1.485.967c-.373.145-.927.32-1.955.365-1.071.047-1.425.059-3.855.059s-2.784-.012-3.855-.06c-1.028-.046-1.581-.219-1.955-.365a3.99 3.99 0 0 1-1.485-.967 3.99 3.99 0 0 1-.967-1.485c-.145-.373-.32-.927-.365-1.955C2.012 14.784 2 14.43 2 12s.012-2.784.06-3.855c.046-1.028.219-1.581.365-1.955a3.99 3.99 0 0 1 .967-1.485 3.99 3.99 0 0 1 1.485-.967c.373-.145.927-.32 1.955-.365 1.071-.047 1.425-.059 3.855-.059zm0 1.802c-2.39 0-2.674.01-3.617.053-.872.04-1.346.185-1.66.307-.417.162-.714.355-.99.63-.275.277-.468.574-.63.99-.122.314-.267.788-.307 1.66-.043.943-.053 1.226-.053 3.617s.01 2.674.053 3.617c.04.872.185 1.346.307 1.66.162.417.355.714.63.99.276.275.573.468.99.63.314.122.788.267 1.66.307.943.043 1.226.053 3.617.053s2.674-.01 3.617-.053c.872-.04 1.346-.185 1.66-.307.417-.162.714-.355.99-.63.275-.276.468-.573.63-.99.122-.314.267-.788.307-1.66.043-.943.053-1.226.053-3.617s-.01-2.674-.053-3.617c-.04-.872-.185-1.346-.307-1.66a3.393 3.393 0 0 0-.63-.99 3.411 3.411 0 0 0-.99-.63c-.314-.122-.788-.267-1.66-.307-.943-.043-1.226-.053-3.617-.053zm0 3.033a4.965 4.965 0 1 1 0 9.93 4.965 4.965 0 0 1 0-9.93zm0 8.128a3.163 3.163 0 1 0 0-6.326 3.163 3.163 0 0 0 0 6.326zm5.163-8.156a1.164 1.164 0 1 1-2.328 0 1.164 1.164 0 0 1 2.328 0z"></path></svg>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-label-caps font-label-caps text-primary mb-stack-md">Quick Links</h4>
+<ul class="space-y-2">
+<li><a class="text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Our Story</a></li>
+<li><a class="text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Contact Us</a></li>
+<li><a class="text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Shipping Policy</a></li>
+<li><a class="text-body-sm text-on-surface-variant hover:text-primary transition-all" href="#">Returns</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-caps font-label-caps text-primary mb-stack-md">Newsletter</h4>
+<p class="text-body-sm text-on-surface-variant mb-4">Be the first to hear about new collections.</p>
+<div class="flex">
+<input class="bg-surface-container-low border-none rounded-l-lg w-full text-body-sm focus:ring-1 focus:ring-primary" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-on-primary px-4 rounded-r-lg font-label-caps text-[10px]">Join</button>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop py-8 border-t border-outline-variant/10 text-center">
+<p class="text-body-sm text-on-surface-variant/60">© 2024 Zefikaluxe.id. Crafted for Grace.</p>
+</div>
+</footer>
+<script>
+        function toggleSideNav() {
+            const sideNav = document.getElementById('sideNav');
+            const isOpen = !sideNav.classList.contains('translate-x-full');
+            if(isOpen) {
+                sideNav.classList.add('translate-x-full');
+            } else {
+                sideNav.classList.remove('translate-x-full');
+            }
+        }
+
+        // Add to Cart Micro-interaction
+        document.querySelectorAll('button').forEach(btn => {
+            if(btn.innerText.includes('Add to Cart')) {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    // Open drawer automatically for feedback
+                    toggleSideNav();
+                });
+            }
+        });
+    </script>
+</body></html>
